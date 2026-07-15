@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+/* Gilroy — the typeface used on wyze.com and in the Figma design. */
+@font-face {
+  font-family: 'Gilroy';
+  src: url('./assets/fonts/Gilroy-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('./assets/fonts/Gilroy-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('./assets/fonts/Gilroy-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Gilroy';
+  src: url('./assets/fonts/Gilroy-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Gilroy', ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #5d2ee0;
+  --color-brand-dark: #4a24b6;
+  --color-lavender: #edf1fd;
+  --color-panel: #eef2fe;
+  --color-panel-border: #c5cff4;
+  --color-ink: #23272e;
+  --color-body: #6a7076;
+  --color-label: #9ca3af;
+  --color-sale: #e8453c;
+  --color-good: #00a870;
+  --color-chip: #7ed7b8;
+  --color-line: #e2e6ef;
+}
+
+html {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+}
