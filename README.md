@@ -1,8 +1,3 @@
-# Wyze Bundle Builder
-
-A React prototype of a multi-step security-system bundle builder with a live review panel,
-rebuilt from the provided Figma design.
-
 ## Run it
 
 ```bash
